@@ -1,3 +1,60 @@
+# Carehub -  – Digital Childcare  Management Dashboard
+
+
+Care Hub is a web-based platform that centralizes tools for childcare providers, administrators, and parents to manage daily operations securely and efficiently.  
+The system combines modern authentication, connected third-party portals, and real-time communication into one clean dashboard.
+
+------
+Core Features
+- Secure Authentication **
+Login, Forgot Password, Reset Password, and Role-Based Access built with AWS Cognito for strong encryption and MFA.
+- Connected Accounts **
+  Integrate external provider portals (MERIT, DCYF, SAW, Billing etc.) through a *Connect / Manage* system using OAuth or browser password managers.  
+  Status indicators show **Connected**, **Not Connected**, or **Action required** states.
+- Dashboard Workspaces**  
+  Each portal (Billing, Attendance, Communication) is accessible from one intuitive interface.
+- Cloud Storage**  
+  Upload and manage files using Amazon S3 with secure presigned URLs.
+- Responsive Design**  
+  Built with React + Tailwind CSS for desktop-first layouts that adapt seamlessly to tablets and phones.
+- Data Privacy**  
+  User credentials are never stored; all sensitive operations occur through AWS services with encrypted tokens.
+
+------
+Tech Stack
+
+|Layer | tools|
+|Frontend| React, Vite, Tailwind CSS (Styling) |
+|Authentication | AWS Cognito |
+|Storage | AWS S3 |
+|API Integration | AWS API Gateway + Lambda |
+|Deployment  | AWS Amplify Hosting |
+|Version Control | Git + GitHub |
+
+------
+Purpose
+Care Hub streamlines the daily management tasks that childcare centers and Family Home child care providers juggle across multiple platforms.  
+By offering one secure login and a unified dashboard, it reduces administrative stress and helps educators focus more on children’s development and family communication.
+
+------
+Code Structure
+
+care-hub/
+ ├── public/                
+ ├── src/
+ │   ├── components/        # Reusable UI components (Button, Input, Toast)
+ │   ├── pages/             # Figma-based screens (Login, Dashboard, Connected Accounts)
+ │   ├── App.jsx            # Main app entry
+ │   └── index.css          # Tailwind base styles
+ ├── tailwind.config.js
+ ├── package.json
+ └── README.md
+
+
+
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
